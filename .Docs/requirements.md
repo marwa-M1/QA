@@ -10,7 +10,7 @@
 
 - قاعدة البيانات: SQL Server Express، الخادم `localhost\SQLEXPRESS`، بمصادقة Windows (Trusted_Connection=True و TrustServerCertificate=True).
 - الباك إند: ASP.NET Core Web API على .NET 10.
-- الفرونت إند: React (مع Vite).
+- الفرونت إند: blazor auto render
 - واجهة المستخدم عربية بالكامل ويمين لليسار (RTL).
 - لا تضع كلمات مرور أو أسرار داخل الكود، واستخدم ملفات الإعدادات.
 
