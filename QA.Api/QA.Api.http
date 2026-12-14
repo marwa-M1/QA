@@ -1,0 +1,6 @@
+@QA.Api_HostAddress = http://localhost:5202
+
+GET {{QA.Api_HostAddress}}/api/health
+Accept: application/json
+
+###

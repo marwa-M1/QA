@@ -1,0 +1,66 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="AGENTS.md" />
+  </Folder>
+  <Folder Name="/.Docs/">
+    <File Path=".Docs/ACCEPTANCE-CRITERIA.md" />
+    <File Path=".Docs/ARCHITECTURE.md" />
+    <File Path=".Docs/Business Rules.md" />
+    <File Path=".Docs/CODE-REVIEW.md" />
+    <File Path=".Docs/CODING-STANDARDS.md" />
+    <File Path=".Docs/DEVELOPMENT-WORKFLOW.md" />
+    <File Path=".Docs/requirements.md" />
+    <File Path=".Docs/SECURITY.md" />
+    <File Path=".Docs/SKILLS-MAP.md" />
+    <File Path=".Docs/TESTING.md" />
+  </Folder>
+  <Folder Name="/.Docs/API/">
+    <File Path=".Docs/API/ARCHITECTURE.md" />
+    <File Path=".Docs/API/AUTHENTICATION-AND-AUTHORIZATION.md" />
+    <File Path=".Docs/API/CODING-STANDARDS.md" />
+    <File Path=".Docs/API/ENDPOINTS.md" />
+    <File Path=".Docs/API/ERROR-HANDLING.md" />
+    <File Path=".Docs/API/MODELS-AND-MAPPING.md" />
+    <File Path=".Docs/API/SERVICES.md" />
+    <File Path=".Docs/API/VALIDATION-AND-RESPONSES.md" />
+  </Folder>
+  <Folder Name="/.Docs/Core/">
+    <File Path=".Docs/Core/ARCHITECTURE.md" />
+    <File Path=".Docs/Core/CODING-STANDARDS.md" />
+    <File Path=".Docs/Core/DOMAIN-LOGIC.md" />
+    <File Path=".Docs/Core/ENTITIES.md" />
+    <File Path=".Docs/Core/INTERFACES.md" />
+    <File Path=".Docs/Core/MODELS.md" />
+  </Folder>
+  <Folder Name="/.Docs/EF/">
+    <File Path=".Docs/EF/ARCHITECTURE.md" />
+    <File Path=".Docs/EF/CODING-STANDARDS.md" />
+    <File Path=".Docs/EF/DATABASE-DESIGN.md" />
+    <File Path=".Docs/EF/DB-CONTEXT.md" />
+    <File Path=".Docs/EF/MIGRATIONS-AND-SEEDING.md" />
+    <File Path=".Docs/EF/QUERIES-AND-PERFORMANCE.md" />
+    <File Path=".Docs/EF/RELATIONSHIPS.md" />
+    <File Path=".Docs/EF/REPOSITORIES-AND-UNIT-OF-WORK.md" />
+    <File Path=".Docs/EF/TRANSACTIONS-AND-DATA-INTEGRITY.md" />
+  </Folder>
+  <Folder Name="/.Docs/Web/">
+    <File Path=".Docs/Web/API-INTEGRATION.md" />
+    <File Path=".Docs/Web/ASSETS.md" />
+    <File Path=".Docs/Web/AUTHENTICATION-AND-AUTHORIZATION.md" />
+    <File Path=".Docs/Web/CODING-STANDARDS.md" />
+    <File Path=".Docs/Web/COMPONENTS.md" />
+    <File Path=".Docs/Web/DESIGN-SYSTEM.md" />
+    <File Path=".Docs/Web/FEATURES.md" />
+    <File Path=".Docs/Web/ARCHITECTURE.md" />
+    <File Path=".Docs/Web/SCSS.md" />
+    <File Path=".Docs/Web/STATE-MANAGEMENT.md" />
+    <File Path=".Docs/Web/UI-UX.md" />
+    <File Path=".Docs/Web/UX-WRITING.md" />
+  </Folder>
+  <Folder Name="/.Skills/" />
+  <Project Path="QA.Api/QA.Api.csproj" />
+  <Project Path="QA.Core/QA.Core.csproj" />
+  <Project Path="QA.EF/QA.EF.csproj" />
+  <Project Path="QA.Web.Client/QA.Web.Client.csproj" />
+  <Project Path="QA.Web/QA.Web.csproj" />
+</Solution>
